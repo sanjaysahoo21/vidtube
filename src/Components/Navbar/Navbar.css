@@ -1,0 +1,40 @@
+nav {
+    padding: 1rem 2%;
+    justify-content: space-between;
+    box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.2);
+    background-color: #fff;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+.nav-left .menu-icon {
+    width: 3rem;
+    margin-right: 2.5rem;
+}
+.nav-left .logo {
+    width: 13rem;
+}
+.nav-middle .search-box {
+    border: 1px solid #ccc;
+    margin-right: 1.5rem;
+    padding: .8rem 1.2rem;
+    border-radius: 2.5rem;
+}
+.nav-middle .search-box input {
+    width:40rem;
+    border: none;
+    outline: none;
+    background-color: transparent;
+    font-size: 1.6rem;
+}
+.nav-middle .search-box img {
+    width: 1.5rem;
+}
+.nav-right img{
+    width: 2.5rem;
+    margin-right: 2.5rem;
+}
+.nav-right .user-icon {
+    width: 3.5rem;
+    border-radius: 50%;
+}
