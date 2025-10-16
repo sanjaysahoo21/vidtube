@@ -1,10 +1,15 @@
 import React from 'react';
 import './Home.css';
+import Feed from "../../Components/Feed/Feed.jsx";
 import Sidebar from "../../Components/Sidebar/Sidebar.jsx";
+
 function Home({sidebar}) {
     return (
         <>
             <Sidebar sidebar={sidebar}/>
+            <div className={`container ${sidebar?"":'large-container'}`}>
+                <Feed />
+            </div>
         </>
     );
 }

@@ -1,0 +1,24 @@
+.feed {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    grid-column-gap: 1.6rem;
+    grid-row-gap: 3rem;
+    margin-top: 1.5rem;
+}
+.card {
+    font-size: 1.8rem;
+}
+.card img {
+    width: 100%;
+    border-radius: .5rem;
+}
+.card h2 {
+    font-size: 1.6rem;
+    font-weight: 600;
+    color: #000;
+    margin: .5rem 0;
+}
+.card p {
+    font-size: 1.4rem;
+    color: #5a5a5a;
+}
